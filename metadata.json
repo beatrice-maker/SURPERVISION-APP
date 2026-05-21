@@ -1,0 +1,6 @@
+{
+  "name": "Supervision SNMP et Réseau",
+  "description": "Une application de supervision réseau locale complète avec support SNMP GET, GET NEXT, SET, WALK, et gestionnaire de TRAPs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
